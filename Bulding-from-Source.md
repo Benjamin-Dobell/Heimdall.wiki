@@ -8,14 +8,12 @@ First move to a working directory, and clone the project.
 Enter the libpit directory, and build this library. This is statically linked, so it does not need to be installed.
 
     $ cd Heimdall/libpit
-    $ ./autogen.sh
     $ ./configure
     $ make
 
 Enter the heimdall directory, and build the main project. After the build is completed, we will install heimdall.
 
     $ cd ../heimdall
-    $ ./autogen.sh
     $ ./configure
     $ make
     $ sudo make install
